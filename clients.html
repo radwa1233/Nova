@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NOVA BANK - Clients</title>
-  <link rel="icon" type="image/png" href="logo.png">
-  <link rel="stylesheet" href="bankSystem.css">
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+  <link rel="stylesheet" href="assets/css/bankSystem.css">
   <script>
     (function () {
       if (localStorage.getItem('nova-theme') === 'dark') {
@@ -159,8 +159,8 @@
 </div>
 
 <script type="module">
-import { guard, logout, PERMS, hasPermission } from "./auth.js";
-import { db, COL, ROLES } from "./firebase-config.js";
+import { guard, logout, PERMS, hasPermission } from "./assets/js/auth.js";
+import { db, COL, ROLES } from "./assets/js/firebase-config.js";
 import {
   collection, getDocs, addDoc, deleteDoc, doc, query, where, serverTimestamp,
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
