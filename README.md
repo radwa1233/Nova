@@ -1,27 +1,26 @@
 # Nova Bank
 
-A bank website: sign in, clients, users with permissions, transfers, currencies and reports. It runs on Firebase (Authentication and Firestore).
+Bank website with sign in, clients, users and permissions, transfers, currencies and reports. Made with HTML, CSS, JavaScript and Firebase.
 
-**Open it:** https://radwa1233.github.io/Nova/
+Live: https://radwa1233.github.io/Nova/
 
-## What is where
+## Files
 
-| Where | What is in it |
-|---|---|
-| The `.html` files here | The pages of the site. The login page is `index.html` |
-| `assets/css/`, `assets/js/`, `assets/img/` | The style, the shared code (`auth.js`, `firebase-config.js`) and the logo |
-| `firestore.rules` | Who can read and write what. Copy it into Firebase Console > Firestore Database > Rules |
-| `docs/` | The plan for moving to Firebase and the notes on each fix |
-| `old/` | The first version of the back end, a small Python server with text files of made-up sample data. The site does not use it any more |
+- The pages are in the main folder. `index.html` is the login page.
+- `assets/`: css, js and the logo
+- `firestore.rules`: the Firestore rules, published from the Firebase console
+- `old/`: first version of the backend (Python and text files). The site doesn't use it anymore.
 
-The console version in C++ has its own repository: [OOP-Bank-System-Project](https://github.com/radwa1233/OOP-Bank-System-Project).
+The console version in C++ is here: [OOP-Bank-System-Project](https://github.com/radwa1233/OOP-Bank-System-Project)
 
-## Run it on your computer
+## Staff permissions
 
-The pages need a web server, so opening the file directly does not work. From this folder:
+Saved as one number. Add the numbers to give more than one permission.
 
-```sh
-python -m http.server 8000
-```
+-1 everything, 1 view, 2 create, 4 edit, 8 delete, 16 reports, 32 settings, 64 manage users
 
-Then open http://localhost:8000/
+## Run locally
+
+    python -m http.server 8000
+
+Then open http://localhost:8000
